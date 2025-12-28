@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+
+    <main>
+        <nav>
+            <div class="left">Kanban</div>
+            <div class="right">
+                <button id="toggle-modal">Add New Task</button>
+            </div>
+        </nav>
+        <section class="board">
+          <div id="todo" class="task-column">
+            <div class="heading">
+                <div class="left">Todo</div>
+                <div id="todo-count" class="right">Count</div>
+            </div>
+           
+          </div>
+          <div id="progress" class="task-column">
+             <div class="heading">
+                <div class="left">In Progress</div>
+                <div id="progress-count" class="right">Count</div>
+            </div>
+          </div>
+          <div id="review" class="task-column">
+             <div class="heading">
+                <div class="left">Review</div>
+                <div id="review-count" class="right">Count</div>
+            </div>
+          </div>
+          <div id="done" class="task-column">
+             <div class="heading">
+                <div class="left">Completed</div>
+                <div id="done-count" class="right">Count</div>
+            </div>
+          </div>
+        </section>
+    </main>
+
+    <div class="modal add-new-task">
+        <div class="bg"></div>
+        <div class="center">
+        <input id="task-title-input" type="text" placeholder="task-title">
+        <textarea id="task-desc-input" placeholder="tast-description"></textarea>
+        <button id="add-new-task" class="add-task-btn">Add Task</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
